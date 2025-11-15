@@ -1,0 +1,5 @@
+outs:
+- md5: b2fc158474ba9f727dc4b7adb439e7aa
+  size: 16803488
+  hash: md5
+  path: model.weights.h5
